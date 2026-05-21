@@ -1,0 +1,17 @@
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Personal scratch
+scratch/
+*.local.yaml
+
+# Cluster artifacts
+*.kubeconfig
+*.snap.db
+kubeconfig
